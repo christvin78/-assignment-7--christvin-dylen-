@@ -1,0 +1,48 @@
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Dashboard container */
+.dashboard {
+  padding: 40px;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.header .subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Card styling */
+.card {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Username */
+.username {
+  font-size: 18px;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 200px;
+}
+
+/* Statistic cards */
+.stat-card {
+  border-radius: 12px !important;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+.stat-number {
+  font-size: 22px;
+}
+
